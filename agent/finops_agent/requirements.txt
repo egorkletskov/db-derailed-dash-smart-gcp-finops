@@ -84,7 +84,7 @@ fsspec==2026.6.0
     #   huggingface-hub
 gcsfs==2026.6.0
     # via finops-agent (app/pyproject.toml)
-google-adk==2.3.0
+google-adk==2.5.0
     # via finops-agent (app/pyproject.toml)
 google-api-core==2.31.0
     # via
